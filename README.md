@@ -45,3 +45,4 @@ The dashboard covers three analytical areas:
 Developed a business-focused Power BI dashboard to monitor customer churn, identify high-risk segments, and support data-driven retention decisions.
 
 **Skills Demonstrated:** Data Analytics | Power BI | DAX | Data Visualization | Business Insights | Customer Segmentation
+## Dashboard_Screenshot ![Dashboard](https://github.com/mayankchandel1106/Customer_Churn_Analysis/blob/main/Customer_churn_analysis_dashboard_Screenshot.jpg)
